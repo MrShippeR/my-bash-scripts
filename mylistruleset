@@ -1,0 +1,4 @@
+#!/bin/bash
+
+echo "Listing nftables and skipping ruleset geoip4 from it:"
+sudo nft list ruleset | sed '/map geoip4 {/,/^[[:space:]]*}$/d'
