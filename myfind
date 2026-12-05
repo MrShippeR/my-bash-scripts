@@ -6,4 +6,4 @@ if [ $# -ne 1 ]; then
 fi
 
 
-grep -iRl "$1" ./
+grep -iRl "$1" ./ 2>/dev/null
