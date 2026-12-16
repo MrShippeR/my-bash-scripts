@@ -1,0 +1,3 @@
+#!/bin/bash
+
+mosh --ssh="ssh -p 2222" vach.cz
